@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <rect width="640" height="400" fill="#eef1f4"/>
+  <rect y="330" width="640" height="70" fill="#e2e6ea"/>
+  <!-- ceiling mount -->
+  <rect x="400" y="30" width="96" height="24" rx="4" fill="#8a8886"/>
+  <rect x="440" y="52" width="14" height="52" fill="#a19f9d"/>
+  <circle cx="447" cy="108" r="17" fill="#a19f9d"/>
+  <g transform="translate(447 112) rotate(-28)">
+    <!-- light cone from the lens, in the camera's own frame -->
+    <path d="M-128 -14 L-620 -190 L-620 202 L-128 14 Z" fill="#0067b8" opacity=".13"/>
+    <path d="M-128 -8 L-620 -84 L-620 96 L-128 8 Z" fill="#0067b8" opacity=".1"/>
+    <!-- body -->
+    <rect x="-34" y="-36" width="180" height="72" rx="18" fill="#33383d"/>
+    <rect x="-34" y="-22" width="180" height="9" rx="4" fill="#464c53"/>
+    <rect x="-124" y="-42" width="94" height="84" rx="14" fill="#464c53"/>
+    <circle cx="-110" cy="0" r="27" fill="#14171a"/>
+    <circle cx="-110" cy="0" r="14" fill="#0067b8"/>
+    <circle cx="-116" cy="-7" r="4.5" fill="#fff" opacity=".85"/>
+    <circle cx="-70" cy="-25" r="4.5" fill="#d13438"/>
+  </g>
+</svg>

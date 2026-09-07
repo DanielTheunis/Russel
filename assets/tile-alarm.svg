@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <rect width="640" height="400" fill="#1b1a19"/>
+  <rect x="210" y="52" width="220" height="296" rx="12" fill="#f3f2f1"/>
+  <rect x="232" y="76" width="176" height="56" rx="4" fill="#0067b8"/>
+  <rect x="246" y="94" width="90" height="8" rx="4" fill="#fff" opacity=".9"/>
+  <rect x="246" y="110" width="56" height="6" rx="3" fill="#fff" opacity=".6"/>
+  <circle cx="384" cy="104" r="7" fill="#7fc4ff"/>
+  <g fill="#c8c6c4">
+    <circle cx="258" cy="172" r="18"/><circle cx="320" cy="172" r="18"/><circle cx="382" cy="172" r="18"/>
+    <circle cx="258" cy="224" r="18"/><circle cx="320" cy="224" r="18"/><circle cx="382" cy="224" r="18"/>
+    <circle cx="258" cy="276" r="18"/><circle cx="320" cy="276" r="18"/><circle cx="382" cy="276" r="18"/>
+  </g>
+  <rect x="240" y="316" width="52" height="12" rx="6" fill="#d13438"/>
+  <rect x="348" y="316" width="52" height="12" rx="6" fill="#107c10"/>
+  <!-- beams either side -->
+  <rect x="80" y="230" width="12" height="118" fill="#3b3a39"/>
+  <rect x="548" y="230" width="12" height="118" fill="#3b3a39"/>
+  <path d="M92 250 H210 M92 280 H210 M430 250 H548 M430 280 H548" stroke="#4aa3e8" stroke-width="3" stroke-dasharray="10 8"/>
+</svg>

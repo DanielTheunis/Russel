@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" preserveAspectRatio="xMaxYMid slice">
+  <rect width="1600" height="640" fill="#e8e3d8"/>
+  <rect x="820" width="780" height="640" fill="#ddd6c8"/>
+  <rect y="560" width="1600" height="80" fill="#d2cabb"/>
+  <!-- screen -->
+  <rect x="950" y="70" width="540" height="310" rx="6" fill="#1b1a19"/>
+  <rect x="966" y="86" width="254" height="139" rx="4" fill="#2f3b47"/>
+  <rect x="1228" y="86" width="246" height="139" rx="4" fill="#2f3b47"/>
+  <rect x="966" y="233" width="254" height="131" rx="4" fill="#2f3b47"/>
+  <rect x="1228" y="233" width="246" height="131" rx="4" fill="#2f3b47" stroke="#4aa3e8" stroke-width="3"/>
+  <g fill="#8fa3b8">
+    <circle cx="1093" cy="140" r="26"/><circle cx="1351" cy="140" r="26"/>
+    <circle cx="1093" cy="284" r="24"/><circle cx="1351" cy="284" r="24"/>
+  </g>
+  <g fill="#c8d3de">
+    <rect x="1060" y="176" width="66" height="8" rx="4"/><rect x="1318" y="176" width="66" height="8" rx="4"/>
+    <rect x="1060" y="318" width="66" height="8" rx="4"/><rect x="1318" y="318" width="66" height="8" rx="4"/>
+  </g>
+  <!-- camera bar -->
+  <rect x="1130" y="392" width="180" height="18" rx="9" fill="#3b3a39"/>
+  <circle cx="1220" cy="401" r="6" fill="#1b1a19"/>
+  <!-- table -->
+  <path d="M880 520 H1560 L1600 640 H840 Z" fill="#b9a58a"/>
+  <path d="M880 520 H1560 L1566 536 H874 Z" fill="#cbb89c"/>
+  <!-- chairs -->
+  <g fill="#4a4a4a">
+    <rect x="930" y="470" width="120" height="56" rx="28"/>
+    <rect x="1150" y="470" width="120" height="56" rx="28"/>
+    <rect x="1370" y="470" width="120" height="56" rx="28"/>
+  </g>
+</svg>

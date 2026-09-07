@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" preserveAspectRatio="xMaxYMid slice">
+  <rect width="1600" height="640" fill="#dfe7ef"/>
+  <circle cx="720" cy="120" r="64" fill="#fff" opacity=".9"/>
+  <path d="M0 540 C 300 500 520 520 760 505 S 1200 470 1600 500 V640 H0Z" fill="#cfd9e3"/>
+  <path d="M0 585 C 400 560 800 575 1600 560 V640 H0Z" fill="#c1ccd8"/>
+  <!-- house -->
+  <path d="M900 640 V430 L1180 290 L1460 430 V640 Z" fill="#2b3a4a"/>
+  <path d="M858 448 L1180 282 L1502 448 L1482 470 L1180 314 L878 470 Z" fill="#1c2733"/>
+  <rect x="1330" y="300" width="50" height="110" fill="#1c2733"/>
+  <rect x="960" y="480" width="72" height="92" fill="#dfe7ef"/>
+  <rect x="1150" y="480" width="72" height="92" fill="#dfe7ef"/>
+  <rect x="1300" y="480" width="72" height="160" fill="#dfe7ef"/>
+  <rect x="1330" y="480" width="6" height="160" fill="#2b3a4a"/>
+  <!-- dish pole -->
+  <rect x="1085" y="215" width="10" height="120" fill="#4a5a6b"/>
+  <!-- dish -->
+  <g transform="translate(1090 200) rotate(-25)">
+    <ellipse rx="82" ry="108" fill="#f3f5f7"/>
+    <ellipse cx="14" cy="0" rx="62" ry="90" fill="#dbe2e8"/>
+    <ellipse rx="82" ry="108" fill="none" stroke="#9aa3ad" stroke-width="5"/>
+  </g>
+  <path d="M1134 295 C 1160 300 1185 280 1195 250" fill="none" stroke="#4a5a6b" stroke-width="8" stroke-linecap="round"/>
+  <rect x="1180" y="232" width="30" height="18" rx="6" fill="#2b3a4a" transform="rotate(-25 1195 241)"/>
+  <!-- signal -->
+  <path d="M1182.8 176.1 A70 70 0 0 1 1263.9 232.8" fill="none" stroke="#0067b8" stroke-width="8" stroke-linecap="round"/>
+  <path d="M1174.2 126.8 A120 120 0 0 1 1313.2 224.2" fill="none" stroke="#0067b8" stroke-width="8" stroke-linecap="round" opacity=".65"/>
+  <path d="M1165.5 77.6 A170 170 0 0 1 1362.4 215.5" fill="none" stroke="#0067b8" stroke-width="8" stroke-linecap="round" opacity=".35"/>
+</svg>
