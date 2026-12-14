@@ -35,6 +35,7 @@
   if (useSmooth) {
     window.addEventListener('wheel', function (e) {
       if (e.ctrlKey || document.body.classList.contains('lock')) return;
+      if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return; // sideways trackpad swipes stay native
       // let scrollable inner elements handle their own wheel
       var el = e.target.closest('textarea, select, [data-native-scroll]');
       if (el) return;
@@ -109,7 +110,7 @@
   var hz = $('.hz'), track = $('.hz-track'), hzNow = $('.hz-now'), hzBar = $('.hz-bar');
   var hzDistance = 0, hzOn = false;
   function sizeHz() {
-    hzOn = window.innerWidth > 900;
+    hzOn = window.innerWidth > 900 && window.innerHeight > 600;
     if (!hzOn) { hz.style.height = ''; track.style.removeProperty('--x'); return; }
     hzDistance = Math.max(0, track.scrollWidth - window.innerWidth);
     hz.style.height = (window.innerHeight + hzDistance) + 'px';
@@ -153,7 +154,7 @@
     }
 
     // stacked steps scale down as the next one slides over
-    for (var s = 0; s < steps.length - 1; s++) {
+    if (window.innerHeight > 600) for (var s = 0; s < steps.length - 1; s++) {
       var nextTop = steps[s + 1].getBoundingClientRect().top;
       var thisTop = steps[s].getBoundingClientRect().top;
       var cover = clamp(1 - (nextTop - thisTop) / (steps[s].offsetHeight + 40), 0, 1);
@@ -169,6 +170,7 @@
   }
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('resize', function () { sizeHz(); frame(); });
+  window.addEventListener('orientationchange', function () { setTimeout(function () { sizeHz(); frame(); }, 300); });
   window.addEventListener('load', function () { sizeHz(); frame(); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { sizeHz(); frame(); });
   sizeHz(); frame();
